@@ -26,12 +26,15 @@ resource "google_storage_bucket" "this" {
     var.labels
   )
 
-  lifecycle_rule {
+  dynamic "lifecycle_rule" {
+  for_each = var.lifecycle_age_days > 0 ? [1] : []
+  content {
     condition {
       age = var.lifecycle_age_days
     }
     action {
       type = "Delete"
     }
-  }
+    }
+    }
 }
