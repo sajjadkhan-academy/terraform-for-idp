@@ -1,0 +1,28 @@
+# Terraform-specific files
+
+# Local Terraform directories where providers and modules are stored.
+.terraform/
+
+# Local state files. These can contain sensitive information.
+*.tfstate
+*.tfstate.*.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files to prevent sensitive data from being committed.
+# If you have non-sensitive variables, consider using a different file name
+# or explicitly un-ignoring them (e.g., !example.tfvars).
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are meant to be used locally.
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI configuration files
+.terraformrc
+terraform.rc
