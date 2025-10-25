@@ -15,7 +15,7 @@ provider "google" {
 }
 
 module "bucket" {
-  source = "../modules/gcp-bucket"
+  source = "../../modules/gcp-bucket"
 
   project_id   = var.project_id
   bucket_name  = var.bucket_name
